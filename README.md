@@ -162,4 +162,4 @@ from Software Developer to AI/ML Engineer.
 ## 👤 Author
 Anubhav Choudhary
 GitHub: https://github.com/Anubhav236
-LinkedIn: your-linkedin-url-here
+LinkedIn: https://www.linkedin.com/in/anubhav-choudhary-b10a83194/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BJagtCLOfQ0u%2F1YYNG%2FCiLA%3D%3D
